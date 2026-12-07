@@ -1,0 +1,328 @@
+{
+  "info": {
+    "title": "ReservaSpace",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/venues": {
+      "get": {
+        "summary": "Get all Venues",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "getApiVenues",
+        "x-fern-sdk-method-name": "Get all Venues"
+      },
+      "post": {
+        "summary": "Add Venue",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postApiVenues",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "address",
+                  "postalCode",
+                  "capacity",
+                  "hourlyRate",
+                  "amenities"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "address": {
+                    "type": "string"
+                  },
+                  "capacity": {
+                    "type": "string"
+                  },
+                  "amenities": {
+                    "type": "string"
+                  },
+                  "hourlyRate": {
+                    "type": "string"
+                  },
+                  "postalCode": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "Add Venue"
+      }
+    },
+    "/api/venues/{id}": {
+      "get": {
+        "summary": "Get Venue by ID",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "example": "6b164c1278c7a69b1725cfe2",
+            "required": true
+          }
+        ],
+        "operationId": "getApiVenuesId",
+        "x-fern-sdk-method-name": "Get Venue by ID"
+      },
+      "put": {
+        "summary": "Update Venue by ID",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "example": "6b164c1278c7a69b1725cfe2",
+            "required": true
+          }
+        ],
+        "operationId": "putApiVenuesId",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "capacity",
+                  "amenities",
+                  "name "
+                ],
+                "properties": {
+                  "name ": {
+                    "type": "string"
+                  },
+                  "capacity": {
+                    "type": "string"
+                  },
+                  "amenities": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "Update Venue by ID"
+      },
+      "delete": {
+        "summary": "Delete Venue by ID",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "example": "6b164b9878c7a69b1725cfe1",
+            "required": true
+          }
+        ],
+        "operationId": "deleteApiVenuesId",
+        "x-fern-sdk-method-name": "Delete Venue by ID"
+      }
+    },
+    "/api/reservations": {
+      "post": {
+        "summary": "Add Reservation",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postApiReservations",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "venue",
+                  "start",
+                  "end",
+                  "attendees"
+                ],
+                "properties": {
+                  "end": {
+                    "type": "string"
+                  },
+                  "start": {
+                    "type": "string"
+                  },
+                  "venue": {
+                    "type": "string"
+                  },
+                  "attendees": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "Add Reservation"
+      }
+    },
+    "/api/venues/search": {
+      "post": {
+        "summary": "Search Venues",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postApiVenuesSearch",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "amenities",
+                  "hourlyRate"
+                ],
+                "properties": {
+                  "amenities": {
+                    "type": "string"
+                  },
+                  "hourlyRate": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "Search Venues"
+      }
+    },
+    "/api/reservations/{id}": {
+      "get": {
+        "summary": "Get Reservations by Venue",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "example": "6b15831337097028ce1b89ff",
+            "required": true
+          }
+        ],
+        "operationId": "getApiReservationsId",
+        "x-fern-sdk-method-name": "Get Reservations by Venue"
+      },
+      "put": {
+        "summary": "Update Reservation by ID",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "example": "6b164de478c7a69b1725cfe3",
+            "required": true
+          }
+        ],
+        "operationId": "putApiReservationsId",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "standees",
+                  "venue"
+                ],
+                "properties": {
+                  "venue": {
+                    "type": "string"
+                  },
+                  "standees": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "Update Reservation by ID"
+      },
+      "delete": {
+        "summary": "Delete Reservation by ID",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "example": "6b15eb4638ff24dce6f75c5f",
+            "required": true
+          }
+        ],
+        "operationId": "deleteApiReservationsId",
+        "x-fern-sdk-method-name": "Delete Reservation by ID"
+      }
+    }
+  },
+  "openapi": "3.1.0",
+  "servers": [
+    {
+      "url": "https://{localhost}",
+      "variables": {
+        "localhost": {
+          "default": ""
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "desiredContentHash": "1b510ef56c856f0ce6e3ae7c8b0ffb08ba9c9a4069f89d2132f12bcad2c39482",
+  "docsUrl": "https://jia-xuan-reservaspace.docs.buildwithfern.com",
+  "starter": {
+    "repoOwner": "fern-api",
+    "repoName": "docs-starter-internal",
+    "commitSha": "572bf89d934c52de747c1fad185136827eeb0ce7",
+    "label": "2026-11-19-layout3-centered-tabs"
+  }
+}
