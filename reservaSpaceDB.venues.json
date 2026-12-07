@@ -1,0 +1,46 @@
+[{
+  "_id": {
+    "$oid": "6b15831337097028ce1b89ff"
+  },
+  "name": "National Stadium",
+  "address": "1 Stadium Dr",
+  "postalCode": "397629",
+  "capacity": 55000,
+  "hourlyRate": 20000,
+  "amenities": [
+    "Projectors",
+    "Lights",
+    "Sound",
+    "Lockers"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b164b9878c7a69b1725cfe1"
+  },
+  "name": "Delete Venue",
+  "address": "delete address",
+  "postalCode": "987654",
+  "capacity": 10000,
+  "hourlyRate": 5000,
+  "amenities": [
+    "Projectors"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b164c1278c7a69b1725cfe2"
+  },
+  "name": "Venue",
+  "address": "Address",
+  "postalCode": "564873",
+  "capacity": 2000,
+  "hourlyRate": 760,
+  "amenities": [
+    "Lights",
+    "Sound"
+  ],
+  "__v": 0
+}]

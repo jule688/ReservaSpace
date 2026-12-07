@@ -1,0 +1,327 @@
+{
+  "info": {
+    "_postman_id": "114b0a07-7f78-44fb-9ceb-e80f4386aec2",
+    "name": "ReservaSpace",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60077616",
+    "_collection_link": "https://go.postman.co/collection/60077616-114b0a07-7f78-44fb-9ceb-e80f4386aec2?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Add Venue",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Victoria Concert Hall"
+            },
+            {
+              "key": "address",
+              "value": "11 Empress PI, #01-02"
+            },
+            {
+              "key": "postalCode",
+              "value": "179558"
+            },
+            {
+              "key": "capacity",
+              "value": "670"
+            },
+            {
+              "key": "hourlyRate",
+              "value": "2900"
+            },
+            {
+              "key": "amenities",
+              "value": "[\"Lights\", \"Sound\"]"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{localhost}}/api/venues",
+          "host": [
+            "{{localhost}}"
+          ],
+          "path": [
+            "api",
+            "venues"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search Venues",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "amenities",
+              "value": "[\"Lights\"]"
+            },
+            {
+              "key": "hourlyRate",
+              "value": "10000"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{localhost}}/api/venues/search",
+          "host": [
+            "{{localhost}}"
+          ],
+          "path": [
+            "api",
+            "venues",
+            "search"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get all Venues",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localhost}}/api/venues",
+          "host": [
+            "{{localhost}}"
+          ],
+          "path": [
+            "api",
+            "venues"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Venue by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localhost}}/api/venues/:id",
+          "host": [
+            "{{localhost}}"
+          ],
+          "path": [
+            "api",
+            "venues",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": "6b164c1278c7a69b1725cfe2"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Venue by ID",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "capacity",
+              "value": "55000"
+            },
+            {
+              "key": "amenities",
+              "value": "[\"Projectors\", \"Lights\", \"Sound\", \"Lockers\"]"
+            },
+            {
+              "key": "name ",
+              "value": "Update Venue"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{localhost}}/api/venues/:id",
+          "host": [
+            "{{localhost}}"
+          ],
+          "path": [
+            "api",
+            "venues",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": "6b164c1278c7a69b1725cfe2"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Venue by ID",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{localhost}}/api/venues/:id",
+          "host": [
+            "{{localhost}}"
+          ],
+          "path": [
+            "api",
+            "venues",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": "6b164b9878c7a69b1725cfe1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Add Reservation",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "venue",
+              "value": "6b15831337097028ce1b89ff"
+            },
+            {
+              "key": "start",
+              "value": "2026-12-17T10:00:00.000Z"
+            },
+            {
+              "key": "end",
+              "value": "2026-12-17T16:00:00.000Z"
+            },
+            {
+              "key": "attendees",
+              "value": "20000"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{localhost}}/api/reservations",
+          "host": [
+            "{{localhost}}"
+          ],
+          "path": [
+            "api",
+            "reservations"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Reservations by Venue",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{localhost}}/api/reservations/:id",
+          "host": [
+            "{{localhost}}"
+          ],
+          "path": [
+            "api",
+            "reservations",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": "6b15831337097028ce1b89ff"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Reservation by ID",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "standees",
+              "value": "1970"
+            },
+            {
+              "key": "venue",
+              "value": "6b15831337097028ce1b89ff"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{localhost}}/api/reservations/:id",
+          "host": [
+            "{{localhost}}"
+          ],
+          "path": [
+            "api",
+            "reservations",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": "6b164de478c7a69b1725cfe3"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Reservation by ID",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{localhost}}/api/reservations/:id",
+          "host": [
+            "{{localhost}}"
+          ],
+          "path": [
+            "api",
+            "reservations",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": "6b15eb4638ff24dce6f75c5f"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
