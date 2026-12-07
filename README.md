@@ -1,24 +1,37 @@
 # WAD Project
-Name:  <br>
-Module Group: <br>
+Name: Lee Jia Xuan<br>
+Module Group: L1<br>
 <br> 
 ## Project Title
-Please give a meaningful name for your application. <br>
+ReservaSpace <br>
 <br> 
 ## Key Features
-List ***all features*** of your application.<br>
+1. Add Venue<br>
+2. Search Venues<br>
+3. Get all Venues<br>
+4. Get Venue by ID<br>
+5. Update Venue by ID<br>
+6. Delete Venue by ID<br>
+7. Add Reservation<br>
+8. Get Reservation by Venue<br>
+9. Get Reservation by User<br>
+10. Update Reservation by ID<br>
+11. Delete Reservation by ID<br>
+12. User Login<br>
+13. Register User<br>
+14. User Logout<br>
 <br> 
 ## External APIs[^1] that you would like to use
-Describe which external APIs that you would like to use and how you would use them.<br>
+The external API i would like to use are:<br>
+1. OneMap API to geocode venue addresses<br>
+2. Data Gov SG API to fetch public datasets like public holidays to cross-reference the venue booking dates<br>
 <br> 
 ## External node modules[^1] that you would like to use
-Describe which node modules that you would like to use and how you would use them.<br>
+The external node modules i would like to use are:<br>
+1. bcrypt to encrpyt passwords<br>
+2. dayjs to format dates and calculate durations easier<br>
 <br>
 ## References
-Put all the relevant reference links that you have used for your project.<br>
+I used Gemini to come up with ideas for functions and mock data.<br>
+https://jia-xuan-reservaspace.docs.buildwithfern.com/
 <br>
-<br>
-:warning: This repository includes gitignore file which will not commit certain files or folders (especially node_modules folder) for a node.js project into the repository.  
-**Please do not remove the .gitignore file as it will help to minimize the size of the project in the repository.** 
-<br>
-[^1]: Note that you can still change them at the later stage of the project if you find new APIs or node modules.
